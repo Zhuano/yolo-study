@@ -1,0 +1,14 @@
+path: banana-detection
+#path用于指定数据集的根目录路径
+train: bananas_train/images
+#指定训练集图片的相对路径，结合起来就是 banana-detection/bananas_train/images
+val: bananas_val/images
+#指定验证集图片的相对路径，结合起来就是 banana-detection/bananas_val/images
+nc: 1
+#表示类别数量，1表示只用一种需要检测的目标类别
+names: ["banana"]
+#定义名称列表
+
+#YOLO 体系下通常有两类完全不同的 YAML 配置文件：数据集配置 和 模型架构配置
+#对于数据集配置，除了基础的 path、train、val、nc、names，还可能包含test（测试集路径），kpt_shape（关键点形状），辅助元数据
+#模型架构配置文件用于定义神经网络的层级结构、参数和超参数
